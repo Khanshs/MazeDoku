@@ -3,7 +3,7 @@
 ## Đề tài 13 – Giải mê cung và Sudoku
 
 - **Tên nhóm:** Nhóm 12
-- **Lớp: 08**
+- **Lớp: 01**
 - **Học phần:** Cấu trúc dữ liệu và giải thuật (DASA230179)
 - **Giảng viên hướng dẫn:** Lê Quang Thái
 - **Đơn vị:** Khoa Công nghệ thông tin, Trường Đại học Công nghệ Kỹ thuật TP.HCM
